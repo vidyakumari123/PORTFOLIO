@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07070D"/>
+      <stop offset="50%" stop-color="#0B0F1A"/>
+      <stop offset="100%" stop-color="#0E0B1A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="32%" stop-color="#22D3EE"/>
+      <stop offset="68%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 40) rotate(25) scale(360 220)">
+      <stop stop-color="#10B981" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1040 70) rotate(-15) scale(380 240)">
+      <stop stop-color="#818CF8" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 290) scale(360 180)">
+      <stop stop-color="#EC4899" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#EC4899" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+    <clipPath id="round">
+      <rect width="1200" height="320" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+    <rect width="1200" height="320" fill="url(#orb1)"/>
+    <rect width="1200" height="320" fill="url(#orb2)"/>
+    <rect width="1200" height="320" fill="url(#orb3)"/>
+
+    <!-- Top aurora hairline -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accent)"/>
+
+    <!-- Availability pill -->
+    <g transform="translate(64, 52)">
+      <rect width="268" height="32" rx="16" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="18" cy="16" r="4.5" fill="#10B981">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#34D399" letter-spacing="0.4">OPEN TO WORK · IMMEDIATE / 15 DAYS</text>
+    </g>
+
+    <!-- Main Name -->
+    <text x="64" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="url(#nameGrad)" letter-spacing="-1.8">Vidya Kumari</text>
+
+    <!-- Role subtitle -->
+    <text x="64" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#CBD5E1">Software Development Engineer <tspan fill="#22D3EE">·</tspan> React 19 <tspan fill="#818CF8">·</tspan> Next.js 16 <tspan fill="#EC4899">·</tspan> AI &amp; MCP</text>
+
+    <!-- Subline -->
+    <text x="64" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" fill="#94A3B8">Grithika Labs (2.6+ yrs)  |  MCA, NIT Raipur (8.19 GPA)  |  Bengaluru, India</text>
+
+    <!-- Bottom mini badges -->
+    <g transform="translate(64, 258)">
+      <rect width="142" height="28" rx="8" fill="#1E293B" fill-opacity="0.8" stroke="#334155" stroke-width="1"/>
+      <text x="71" y="18.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#34D399">+35% SEO Traffic</text>
+
+      <rect x="154" width="148" height="28" rx="8" fill="#1E293B" fill-opacity="0.8" stroke="#334155" stroke-width="1"/>
+      <text x="228" y="18.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#22D3EE">+40% E2E Coverage</text>
+
+      <rect x="314" width="166" height="28" rx="8" fill="#1E293B" fill-opacity="0.8" stroke="#334155" stroke-width="1"/>
+      <text x="397" y="18.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#C4B5FD">~99% Abuse Blocked</text>
+
+      <rect x="492" width="146" height="28" rx="8" fill="#1E293B" fill-opacity="0.8" stroke="#334155" stroke-width="1"/>
+      <text x="565" y="18.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#F472B6">Ex-NIC Patna</text>
+    </g>
+
+    <!-- Right-side stylized code card -->
+    <g transform="translate(822, 62)">
+      <rect width="318" height="196" rx="16" fill="#0F172A" fill-opacity="0.82" stroke="url(#accent)" stroke-opacity="0.55" stroke-width="1.2"/>
+      <circle cx="22" cy="22" r="5" fill="#F43F5E" fill-opacity="0.85"/>
+      <circle cx="40" cy="22" r="5" fill="#F59E0B" fill-opacity="0.85"/>
+      <circle cx="58" cy="22" r="5" fill="#10B981" fill-opacity="0.85"/>
+      <text x="76" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748B">vidya.config.ts</text>
+      <line x1="0" y1="40" x2="318" y2="40" stroke="#1E293B" stroke-width="1"/>
+
+      <text x="20" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#818CF8">export const <tspan fill="#22D3EE">engineer</tspan> <tspan fill="#94A3B8">=</tspan> <tspan fill="#E2E8F0">{</tspan></text>
+      <text x="34" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94A3B8">core: <tspan fill="#34D399">['React', 'Next.js', 'TS']</tspan>,</text>
+      <text x="34" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94A3B8">api: <tspan fill="#FBBF24">['Node', 'Express', 'SQL']</tspan>,</text>
+      <text x="34" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94A3B8">ai: <tspan fill="#F472B6">['Claude', 'Cursor', 'MCP']</tspan>,</text>
+      <text x="34" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94A3B8">fuel: <tspan fill="#34D399">'masala chai ☕'</tspan></text>
+      <text x="20" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#E2E8F0">}<tspan fill="#22D3EE"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>_</tspan></text>
+    </g>
+
+    <!-- Subtle rounded frame border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="21.5" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
+  </g>
+</svg>

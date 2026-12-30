@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" fill="none">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07070D"/>
+      <stop offset="50%" stop-color="#0C111E"/>
+      <stop offset="100%" stop-color="#0E0B1A"/>
+    </linearGradient>
+    <linearGradient id="fline" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="35%" stop-color="#22D3EE"/>
+      <stop offset="70%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="100" rx="16" fill="url(#fbg)"/>
+  <rect x="0" y="96" width="1200" height="4" rx="2" fill="url(#fline)"/>
+  <text x="600" y="46" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F1F5F9">Built in Bengaluru with clean TypeScript, Playwright tests &amp; masala chai</text>
+  <text x="600" y="72" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#94A3B8">vidya-kumari-portfolio.onrender.com  ·  vidyakumari4me@gmail.com  ·  +91-8210715451</text>
+</svg>
