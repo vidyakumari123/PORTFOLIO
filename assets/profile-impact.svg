@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 156" width="1200" height="156" fill="none">
+  <defs>
+    <linearGradient id="ibg" x1="0" y1="0" x2="1200" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07080F"/>
+      <stop offset="100%" stop-color="#0E101D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1 -->
+  <g transform="translate(0, 8)">
+    <rect width="186" height="140" rx="16" fill="url(#ibg)" stroke="#10B981" stroke-opacity="0.35" stroke-width="1.2"/>
+    <rect x="0" y="0" width="186" height="3.5" rx="2" fill="#10B981"/>
+    <text x="93" y="64" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="34" font-weight="800" fill="#34D399">+35%</text>
+    <text x="93" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">Organic Traffic</text>
+    <text x="93" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#94A3B8">Core Web Vitals &amp; SSR</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(202.8, 8)">
+    <rect width="186" height="140" rx="16" fill="url(#ibg)" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1.2"/>
+    <rect x="0" y="0" width="186" height="3.5" rx="2" fill="#22D3EE"/>
+    <text x="93" y="64" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="34" font-weight="800" fill="#22D3EE">+40%</text>
+    <text x="93" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">E2E Coverage</text>
+    <text x="93" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#94A3B8">Playwright Automation</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(405.6, 8)">
+    <rect width="186" height="140" rx="16" fill="url(#ibg)" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <rect x="0" y="0" width="186" height="3.5" rx="2" fill="#818CF8"/>
+    <text x="93" y="64" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="34" font-weight="800" fill="#A5B4FC">15+</text>
+    <text x="93" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">UI Modules</text>
+    <text x="93" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#94A3B8">Hooks &amp; Design System</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(608.4, 8)">
+    <rect width="186" height="140" rx="16" fill="url(#ibg)" stroke="#EC4899" stroke-opacity="0.35" stroke-width="1.2"/>
+    <rect x="0" y="0" width="186" height="3.5" rx="2" fill="#EC4899"/>
+    <text x="93" y="64" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="34" font-weight="800" fill="#F472B6">~99%</text>
+    <text x="93" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">Abuse Blocked</text>
+    <text x="93" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#94A3B8">Clerk RBAC + Arcjet</text>
+  </g>
+
+  <!-- Card 5 -->
+  <g transform="translate(811.2, 8)">
+    <rect width="186" height="140" rx="16" fill="url(#ibg)" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="1.2"/>
+    <rect x="0" y="0" width="186" height="3.5" rx="2" fill="#F59E0B"/>
+    <text x="93" y="64" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="32" font-weight="800" fill="#FBBF24">5,000+</text>
+    <text x="93" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">SAP Records</text>
+    <text x="93" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#94A3B8">Live ERP PO Sync</text>
+  </g>
+
+  <!-- Card 6 -->
+  <g transform="translate(1014, 8)">
+    <rect width="186" height="140" rx="16" fill="url(#ibg)" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <rect x="0" y="0" width="186" height="3.5" rx="2" fill="#38BDF8"/>
+    <text x="93" y="64" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="34" font-weight="800" fill="#38BDF8">~70%</text>
+    <text x="93" y="92" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">Faster AI Eval</text>
+    <text x="93" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#94A3B8">Prept Interview Engine</text>
+  </g>
+</svg>

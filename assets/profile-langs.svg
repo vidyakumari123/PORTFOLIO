@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 215" width="580" height="215" fill="none">
+  <defs>
+    <linearGradient id="lbg" x1="0" y1="0" x2="580" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07080F"/>
+      <stop offset="100%" stop-color="#110E1E"/>
+    </linearGradient>
+    <linearGradient id="ltopBar" x1="0" y1="0" x2="580" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="50%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <radialGradient id="lglow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110 110) scale(160 120)">
+      <stop stop-color="#EC4899" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#EC4899" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="lclip">
+      <rect width="580" height="215" rx="18"/>
+    </clipPath>
+    <clipPath id="barClip">
+      <rect x="28" y="68" width="524" height="12" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#lclip)">
+    <rect width="580" height="215" fill="url(#lbg)"/>
+    <rect width="580" height="215" fill="url(#lglow)"/>
+    <rect width="580" height="3.5" fill="url(#ltopBar)"/>
+
+    <!-- Title -->
+    <text x="28" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F472B6">Top Languages (by Repo Share)</text>
+    <text x="28" y="55" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#64748B">Live breakdown across 49 typed public repositories</text>
+
+    <!-- Stacked Proportion Bar -->
+    <g clip-path="url(#barClip)">
+      <rect x="28" y="68" width="363.6" height="12" fill="#F59E0B"/>
+      <rect x="391.6" y="68" width="106.9" height="12" fill="#EC4899"/>
+      <rect x="498.5" y="68" width="43" height="12" fill="#22D3EE"/>
+      <rect x="541.5" y="68" width="10.5" height="12" fill="#818CF8"/>
+    </g>
+
+    <!-- Individual Bars -->
+    <!-- JavaScript -->
+    <g transform="translate(28, 106)">
+      <circle cx="5" cy="-4" r="4.5" fill="#F59E0B"/>
+      <text x="18" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">JavaScript (ES6+)</text>
+      <text x="524" y="0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#FBBF24">34 repos · 69.4%</text>
+      <rect x="0" y="7" width="524" height="5" rx="2.5" fill="#1E293B"/>
+      <rect x="0" y="7" width="363.6" height="5" rx="2.5" fill="#F59E0B">
+        <animate attributeName="width" values="0;363.6" dur="1.1s" fill="freeze"/>
+      </rect>
+    </g>
+
+    <!-- HTML -->
+    <g transform="translate(28, 134)">
+      <circle cx="5" cy="-4" r="4.5" fill="#EC4899"/>
+      <text x="18" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">HTML5</text>
+      <text x="524" y="0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#F472B6">10 repos · 20.4%</text>
+      <rect x="0" y="7" width="524" height="5" rx="2.5" fill="#1E293B"/>
+      <rect x="0" y="7" width="106.9" height="5" rx="2.5" fill="#EC4899">
+        <animate attributeName="width" values="0;106.9" dur="1.1s" fill="freeze"/>
+      </rect>
+    </g>
+
+    <!-- TypeScript -->
+    <g transform="translate(28, 162)">
+      <circle cx="5" cy="-4" r="4.5" fill="#22D3EE"/>
+      <text x="18" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">TypeScript</text>
+      <text x="524" y="0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#22D3EE">4 repos · 8.2%</text>
+      <rect x="0" y="7" width="524" height="5" rx="2.5" fill="#1E293B"/>
+      <rect x="0" y="7" width="43" height="5" rx="2.5" fill="#22D3EE">
+        <animate attributeName="width" values="0;43" dur="1.1s" fill="freeze"/>
+      </rect>
+    </g>
+
+    <!-- CSS -->
+    <g transform="translate(28, 190)">
+      <circle cx="5" cy="-4" r="4.5" fill="#818CF8"/>
+      <text x="18" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">CSS3 / Tailwind</text>
+      <text x="524" y="0" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#A5B4FC">1 repo · 2.0%</text>
+      <rect x="0" y="7" width="524" height="5" rx="2.5" fill="#1E293B"/>
+      <rect x="0" y="7" width="12" height="5" rx="2.5" fill="#818CF8"/>
+    </g>
+
+    <rect x="0.75" y="0.75" width="578.5" height="213.5" rx="17.5" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1.5"/>
+  </g>
+</svg>
